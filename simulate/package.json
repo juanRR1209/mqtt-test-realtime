@@ -1,0 +1,10 @@
+{
+  "name": "simulate",
+  "version": "1.0.0",
+  "main": "index.js",
+  "license": "Apache-2.0",
+  "dependencies": {
+    "mqtt": "^4.3.8",
+    "redis": "^5.11.0"
+  }
+}
